@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10251f">
+  <title>Merry Christmas ❤️</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@500;600;700&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="snow" aria-hidden="true"></div>
+
+  <!-- Màn hình 1: Lời chào -->
+  <section class="screen active hero" id="screen-home">
+    <div class="lights" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <p class="eyebrow">A LITTLE CHRISTMAS SURPRISE FOR YOU</p>
+    <h1>Merry Christmas</h1>
+    <p class="subtitle">Gửi tới người đẹp ❤️</p>
+    <p class="intro">tôi có một món quà nhỏ muốn dành tặng bạn...</p>
+    <div class="tree-wrap" aria-label="Cây thông Giáng Sinh">
+      <div class="star">✦</div>
+      <div class="tree"><span class="tree-layer layer1"></span><span class="tree-layer layer2"></span><span class="tree-layer layer3"></span><span class="trunk"></span>
+        <b class="ornament o1">●</b><b class="ornament o2">●</b><b class="ornament o3">●</b><b class="ornament o4">●</b><b class="ornament o5">●</b>
+      </div>
+      <div class="tree-gift gift-a"></div><div class="tree-gift gift-b"></div>
+    </div>
+    <button class="next-btn" data-go="screen-gift">Mở món quà của tôi đi bạn <span>♡</span></button>
+    <button class="music-btn" id="musicBtn" type="button">♫ Bật nhạc Noel</button>
+  </section>
+
+  <!-- Màn hình 2: Hộp quà -->
+  <section class="screen gift-section" id="screen-gift">
+    <p class="section-kicker">A GIFT FOR YOU</p>
+    <h2>Có một món quà dành riêng cho bạn...</h2>
+    <p class="muted">Chạm vào hộp quà để khám phá điều bí mật nhé!</p>
+    <button class="gift-box" id="giftBox" aria-label="Mở hộp quà" type="button">
+      <span class="gift-lid"></span><span class="gift-body"></span><span class="gift-ribbon-v"></span><span class="gift-ribbon-h"></span><span class="gift-bow"></span>
+    </button>
+    <p class="tap-hint" id="tapHint">♡ Chạm để mở quà ♡</p>
+    <button class="next-btn hidden" id="toLetter">Đọc lời nhắn bên trong <span>→</span></button>
+    <button class="back-btn" data-go="screen-home">← Quay lại</button>
+  </section>
+
+  <!-- Màn hình 3: Lời chúc -->
+  <section class="screen letter-screen" id="screen-letter">
+    <p class="section-kicker">A LETTER FROM MY HEART</p>
+    <article class="letter show">
+      <div class="letter-heart">♥</div>
+      <h3>giáng sinh an lành die Person, die ich liebe,</h3>
+      <p>người bạn đặc biệt của tôi .</p>
+      <p>mong rằng mùa noel này sẽ mang đến cho bạn thật nhiều niềm vui , bình yên và nhiều điều tốt đẹp nhất . cảm ơn đã xuất hiện trong thanh xuân của tôi nha . cảm ơn thời gian qua ... nhé . tôi không mong gì hơn ngoài việc bạn luôn hạnh phúc , luôn được yêu thương dù cuộc sống có thay đổi thế nào , chúng ta vẫn sẽ là người bạn thân thiết nhé .</p>
+      <p class="signature">Merry Christmas, my love! <span>❤️</span></p>
+      <p class="sign-small">— die Person, die ich liebe —</p>
+    </article>
+    <button class="next-btn" data-go="screen-memories">Xem lại kỷ niệm mà tôi luôn lưu trữ trong lòng nhé <span>♡</span></button>
+    <button class="back-btn" data-go="screen-gift">← Quay lại hộp quà</button>
+  </section>
+
+  <!-- Màn hình 4: Ảnh kỷ niệm -->
+  <section class="screen memories" id="screen-memories">
+    <p class="section-kicker">OUR LITTLE MOMENTS</p>
+    <h2>Những khoảnh khắc đáng nhớ</h2>
+    <p class="muted">Thay những hình mẫu bên dưới bằng ảnh kỷ niệm của hai bạn.</p>
+    <div class="photo-grid">
+      <figure><img src="images/photo1.jpg" alt="Kỷ niệm 1"><figcaption>Khoảnh khắc mà tôi nhớ nhất ♡</figcaption></figure>
+      <figure><img src="images/photo2.jpg" alt="Kỷ niệm 2"><figcaption>ảnh mà tôi nhớ  , lòng đã vui</figcaption></figure>
+      <figure><img src="images/photo3.jpg" alt="Kỷ niệm 3"><figcaption>mong vẫn được như này mãi</figcaption></figure>
+    </div>
+    <p class="ending">Mong rằng sẽ còn thật nhiều ảnh đẹp trong mùa Giáng Sinh nhé bạn tôi luôn muốn được chụp ảnh với bạn. ❤️</p>
+    <button class="next-btn" data-go="screen-home">Xem lại từ đầu <span>↻</span></button>
+  </section>
+
+  <footer class="site-footer">Made with love, just for you · Merry Christmas ❤️</footer>
+<audio id="christmasAudio"
+       src="music/viacheslavstarostin-we-wish-you-a-merry-christmas-444573.mp3"
+       autoplay
+       loop
+       preload="auto"></audio>
+  <script src="script.js"></script>
+</body>
+</html>
